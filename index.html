@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#05070d">
+<title>TAMIA 3D: Mountain &amp; Tuner Legends</title>
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}}
+</script>
+</head>
+<body>
+<div id="game-root"></div>
+<div id="ui-root"></div>
+<div id="touch-root" class="hidden"></div>
+<div id="error-box" class="hidden"></div>
+<script>if (location.protocol === 'file:') { const b = document.getElementById('error-box'); b.innerHTML = '<h2>Jalankan lewat server lokal</h2><p>Buka folder proyek lalu jalankan <b>npx serve .</b> atau gunakan Live Server.</p>'; b.classList.remove('hidden'); }</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
